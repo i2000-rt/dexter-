@@ -1,0 +1,240 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Dexter Morgan - El Oscuro Pasajero</title>
+    <style>
+        body {
+            margin: 0;
+            font-family: 'Segoe UI', sans-serif;
+            background-color: #0b0b0b;
+            color: #e0e0e0;
+            scroll-behavior: smooth;
+        }
+
+        h1, h2, h3 {
+            color: #b00000;
+            text-shadow: 0 0 10px #700000;
+        }
+
+        a {
+            text-decoration: none;
+            color: #fff;
+        }
+
+        .sidebar {
+            position: fixed;
+            top: 0;
+            left: 0;
+            width: 230px;
+            height: 100%;
+            background-color: #111;
+            border-right: 3px solid #b00000;
+            padding-top: 30px;
+        }
+
+        .sidebar h2 {
+            text-align: center;
+            margin-bottom: 20px;
+            font-size: 1.4em;
+        }
+
+        .sidebar a {
+            display: block;
+            padding: 12px 20px;
+            border-bottom: 1px solid #222;
+            transition: 0.3s;
+        }
+
+        .sidebar a:hover {
+            background-color: #b00000;
+            color: #fff;
+            padding-left: 30px;
+        }
+
+        .content {
+            margin-left: 250px;
+            padding: 30px;
+        }
+
+        section {
+            margin-bottom: 70px;
+            border-bottom: 2px solid #700000;
+            padding-bottom: 30px;
+        }
+
+        .gallery {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 15px;
+        }
+
+        .gallery img {
+            width: 100%;
+            height: 100%;
+            border-radius: 10px;
+            transition: 0.3s ease;
+        }
+
+        .gallery img:hover {
+            transform: scale(1.05);
+            box-shadow: 0 0 20px #b00000;
+        }
+
+        .character {
+            background-color: #1a1a1a;
+            border-left: 4px solid #b00000;
+            padding: 20px;
+            margin-bottom: 20px;
+            border-radius: 10px;
+        }
+
+        .character img {
+            width: 200px;
+            border-radius: 10px;
+            float: left;
+            margin-right: 20px;
+        }
+
+        .character::after {
+            content: "";
+            display: block;
+            clear: both;
+        }
+
+        .top {
+            position: fixed;
+            bottom: 20px;
+            right: 20px;
+            background-color: #b00000;
+            padding: 12px 18px;
+            border-radius: 50%;
+            color: white;
+            font-weight: bold;
+            text-align: center;
+            box-shadow: 0 0 10px #700000;
+            transition: 0.3s;
+        }
+
+        .top:hover {
+            background-color: #ff0000;
+        }
+
+        footer {
+            text-align: center;
+            padding: 30px;
+            border-top: 2px solid #700000;
+            color: #777;
+            background-color: #111;
+        }
+    </style>
+</head>
+<body>
+    <div class="sidebar">
+        <h2>🔪 DEXTER</h2>
+        <a href="#biografia">Biografía</a>
+        <a href="#personajes">Personajes</a>
+        <a href="#temporadas">Temporadas</a>
+        <a href="#galeria">Galería</a>
+        <a href="#frases">Frases</a>
+        <a href="#curiosidades">Curiosidades</a>
+        <a href="#legado">Legado</a>
+        <a href="#configuracion">Configuración</a>
+    </div>
+
+    <div class="content">
+        <section id="biografia">
+            <h1>Dexter Morgan</h1>
+            <p><b>Dexter Morgan</b> es un personaje ficticio, protagonista de la serie “Dexter”. 
+            Trabaja como analista forense especializado en patrones de sangre en la policía de Miami, 
+            pero lleva una doble vida como asesino en serie que solo mata a otros asesinos. 
+            Su historia explora la moral, el trauma y la dualidad humana.</p>
+            <p>Desde pequeño, Dexter mostró impulsos homicidas, pero su padre adoptivo, Harry Morgan, 
+            canalizó esos instintos en un “código”: solo debía matar a quienes merecían morir. 
+            Ese código define su vida y lo mantiene oculto detrás de una fachada de normalidad.</p>
+        </section>
+
+        <section id="personajes">
+            <h2>Personajes Importantes</h2>
+
+            <div class="character">
+                <img src="https://i.pinimg.com/736x/8b/66/27/8b662742fec9dc16f081a1381d99a6b5.jpg" alt="Dexter Morgan">
+                <h3>Dexter Morgan</h3>
+                <p>Dexter es el protagonista. Frío, meticuloso y con una mente analítica impresionante, 
+                trabaja para la policía mientras oculta su verdadera naturaleza: la de un asesino en serie 
+                que sigue un estricto código moral.</p>
+                <p>A lo largo de la serie, Dexter lucha con su humanidad, la culpa y las consecuencias 
+                de sus actos, intentando mantener el equilibrio entre su fachada normal y su oscuro pasajero.</p>
+            </div>
+
+            <div class="character">
+                <img src="https://media.vanityfair.com/photos/686fb6b8f362fbc149b0f907/4%3A3/w_964%2Ch_723%2Cc_limit/michael%20c%20hall%20dexter.jpg" alt="Debra Morgan">
+                <h3>Debra Morgan</h3>
+                <p>Debra es la hermana adoptiva de Dexter y una agente apasionada de la policía de Miami. 
+                Aunque desconoce el oscuro secreto de su hermano por mucho tiempo, mantiene con él una relación 
+                intensa y emocionalmente compleja.</p>
+                <p>Su evolución la lleva desde ser una policía impulsiva hasta una figura trágica que enfrenta 
+                las consecuencias de los actos de Dexter y del propio sistema que los rodea.</p>
+            </div>
+        </section>
+
+        <section id="temporadas">
+            <h2>Línea de Tiempo / Temporadas</h2>
+            <ul>
+                <li><b>Temporada 1:</b> Dexter descubre al "Asesino del Camión de Hielo" y su propia conexión con él.</li>
+                <li><b>Temporada 2:</b> Su vida se complica cuando descubren sus bolsas de víctimas en el mar.</li>
+                <li><b>Temporada 3:</b> Aparece Miguel Prado, un aliado que se convierte en enemigo.</li>
+                <li><b>Temporada 4:</b> Enfrenta al "Trinity Killer" y sufre la pérdida más grande de su vida.</li>
+                <li><b>Temporada 5:</b> Dexter busca redención ayudando a Lumen a vengarse de sus agresores.</li>
+                <li><b>Temporada 6:</b> Surgen temas religiosos con los asesinos del “Juicio Final”.</li>
+                <li><b>Temporada 7:</b> Debra descubre su secreto y todo cambia.</li>
+                <li><b>Temporada 8:</b> El final original muestra a Dexter exiliado, luchando con su culpa.</li>
+                <li><b>Dexter: New Blood:</b> Años después, intenta comenzar de nuevo con otro nombre en un pueblo nevado.</li>
+            </ul>
+        </section>
+
+        <section id="galeria">
+            <h2>Galería Sangrienta</h2>
+            <div class="gallery">
+                <img src="https://m.media-amazon.com/images/I/51kNemnCluL._AC_UF894%2C1000_QL80_.jpg" alt="Dexter imagen 1">
+                <img src="https://blogger.googleusercontent.com/img/a/AVvXsEhuZu0xpq7gt5bL9EapXl8MT2SKVyeBAvCjatMmuJRUVbZ8F51hwcz7-uo5Fhk0OMctZG-cHO38qxTqBO6zXo-nEKnJVxXcsR8SdnBBZnQhYU2NYXxO6dfAR1sMIOiffrLBTdEkkMklt5MxnGm6Azic__RnluzFIpIpVsdspZa_TDm7n7HEMvFIAnLTkQ%3Ds16000" alt="Dexter imagen 2">
+                <img src="https://i.pinimg.com/736x/f9/37/63/f93763df8ece208ee6924613c031539d.jpg" alt="Dexter imagen 3">
+            </div>
+        </section>
+
+        <section id="frases">
+            <h2>Frases Memorables</h2>
+            <p>“Si yo tuviera un corazón, esto me rompería el corazón.”</p>
+            <p>“A veces me pregunto qué se siente ser humano.”</p>
+            <p>“La sangre no miente. La gente sí.”</p>
+        </section>
+
+        <section id="curiosidades">
+            <h2>Curiosidades</h2>
+            <ul>
+                <li>El actor Michael C. Hall sufrió cáncer durante la serie y siguió actuando.</li>
+                <li>El personaje está inspirado en un asesino literario del libro “Darkly Dreaming Dexter”.</li>
+                <li>La serie fue filmada en Los Ángeles, aunque representa Miami.</li>
+            </ul>
+        </section>
+
+        <section id="legado">
+            <h2>Legado</h2>
+            <p>“Dexter” redefinió el concepto del antihéroe en la televisión moderna. 
+            Su complejidad moral y su estilo visual influyeron en decenas de producciones posteriores.</p>
+        </section>
+
+        <section id="configuracion">
+            <h2>Configuración</h2>
+            <p>Sección visual decorativa (sin funcionalidad, ya que no se usa JavaScript). Aquí podría ir una simulación de ajustes o temas.</p>
+        </section>
+    </div>
+
+    <a href="#biografia" class="top">↑</a>
+
+    <footer>
+        <p>© 2025 Fanpage de Dexter Morgan. Creada con HTML + CSS. Inspirada en la oscuridad del pasajero.</p>
+    </footer>
+</body>
+</html>
